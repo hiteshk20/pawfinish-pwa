@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#F8F7F4" />
+    <title>PawFinish MY — Editorial Micro-Fundraising</title>
+    <link rel="manifest" href="./manifest.json" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Instrument+Serif&family=JetBrains+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="./css/styles.css" />
+</head>
+
+<body>
+    <!-- TOP FLOATING PILL NAVBAR -->
+    <header class="topbar">
+        <div class="topbar-inner">
+            <div class="brand">
+                <div class="brand-mark">🐾</div>
+                <span class="brand-name">PawFinish MY</span>
+            </div>
+
+            <!-- Desktop Centered Pill Nav -->
+            <nav class="desktop-nav" aria-label="Desktop Navigation">
+                <button class="nav-pill active" data-tab="tab-feed">Finish-Line</button>
+                <button class="nav-pill" data-tab="tab-studio">Live ML Lab</button>
+                <button class="nav-pill" data-tab="tab-evidence">Benchmarks</button>
+            </nav>
+
+            <div class="topbar-right">
+                <button id="open-cmd-btn" class="pill-btn" type="button">
+                    <span>Search</span>
+                    <span class="kbd">⌘K</span>
+                </button>
+                <div class="profile-pill">
+                    <span class="avatar">MY</span>
+                    <span>$0.00 Edge</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- TAB 1: EDITORIAL HERO + 3-COL PASTEL BENTO + FEED -->
+        <section id="tab-feed" class="tab-panel active">
+            <div class="hero-card">
+                <div class="hero-top">
+                    <!-- Left Flank KPI -->
+                    <div class="flank-kpi">
+                        <div class="flank-icon" style="background:var(--sage-soft); color:var(--sage-ink);">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="1.6">
+                                <path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6" />
+                            </svg>
+                        </div>
+                        <div>
+                            <div class="flank-label">1:1 Brand Pool</div>
+                            <div class="flank-val" id="kpi-pool">RM 500</div>
+                        </div>
+                    </div>
+
+                    <!-- Center Serif Hero Metric -->
+                    <div>
+                        <div class="hero-eyebrow">Live Session Shelter Impact</div>
+                        <div class="hero-balance" id="kpi-raised">RM 0.00</div>
+                        <div class="hero-caption">Direct DuitNow micro-gifts + 1:1 Finish-Line matching</div>
+                    </div>
+
+                    <!-- Right Flank KPI -->
+                    <div class="flank-kpi">
+                        <div class="flank-icon" style="background:var(--amber-soft); color:var(--amber-ink);">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="1.6">
+                                <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" />
+                                <polyline points="22 4 12 14.01 9 11.01" />
+                            </svg>
+                        </div>
+                        <div>
+                            <div class="flank-label">Finished 100%</div>
+                            <div class="flank-val" id="kpi-finished">0 milestones</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Subtle Pastel Bar Anchor -->
+                <div class="hero-bars" id="hero-bars" aria-hidden="true"></div>
+            </div>
+
+            <!-- 3-Column Asymmetric Pastel Bento Grid -->
+            <div class="bento-grid">
+                <!-- Bento 1: Overlapping Proportional Pastel Bubbles -->
+                <div class="card">
+                    <div class="card-head">
+                        <div>
+                            <h3 class="card-title">Active Care Mix</h3>
+                            <div class="card-sub">60 rescues · RM15–RM180 units</div>
+                        </div>
+                        <button class="arrow-btn" onclick="window.setFilter('finish')"
+                            title="Filter Finish-Line">↗</button>
+                    </div>
+                    <svg viewBox="0 0 240 105" style="width:100%; height:105px;">
+                        <circle cx="62" cy="54" r="40" fill="#A7D7C5" fill-opacity="0.82" />
+                        <text x="62" y="51" text-anchor="middle" font-size="11" font-weight="700"
+                            fill="#14532D">Deworm</text>
+                        <text x="62" y="65" text-anchor="middle" font-size="10" fill="#14532D">RM 15</text>
+
+                        <circle cx="122" cy="48" r="33" fill="#A8CBE8" fill-opacity="0.82" />
+                        <text x="122" y="46" text-anchor="middle" font-size="10" font-weight="700"
+                            fill="#1E40AF">Vaccine</text>
+                        <text x="122" y="59" text-anchor="middle" font-size="9" fill="#1E40AF">RM 45</text>
+
+                        <circle cx="172" cy="56" r="28" fill="#F3D58D" fill-opacity="0.86" />
+                        <text x="172" y="54" text-anchor="middle" font-size="10" font-weight="700"
+                            fill="#92400E">Food</text>
+                        <text x="172" y="66" text-anchor="middle" font-size="9" fill="#92400E">RM 30</text>
+
+                        <circle cx="212" cy="60" r="22" fill="#E8A5B8" fill-opacity="0.85" />
+                        <text x="212" y="63" text-anchor="middle" font-size="9" font-weight="700"
+                            fill="#9F1239">Spay</text>
+                    </svg>
+                </div>
+
+                <!-- Bento 2: Match Pool Segmented Bar -->
+                <div class="card">
+                    <div class="card-head">
+                        <div>
+                            <h3 class="card-title">1:1 Match Allocation</h3>
+                            <div class="card-sub">Karlan &amp; List optimal ratio</div>
+                        </div>
+                        <button class="arrow-btn" onclick="window.setFilter('finish')" title="View Matched">↗</button>
+                    </div>
+                    <div class="serif-stat" id="bento-pool-pct">100% ready</div>
+                    <div class="seg-bar">
+                        <div class="seg-part" style="width:45%; background:var(--sage);"></div>
+                        <div class="seg-part" style="width:28%; background:var(--amber);"></div>
+                        <div class="seg-part" style="width:17%; background:var(--blue);"></div>
+                        <div class="seg-part" style="width:10%; background:var(--rose);"></div>
+                    </div>
+                    <div class="card-sub">Rationed strictly to overlooked strays in the 75–95% Completion-Effect zone.
+                    </div>
+                </div>
+
+                <!-- Bento 3: Zero-Cost Edge ML -->
+                <div class="card">
+                    <div class="card-head">
+                        <div>
+                            <h3 class="card-title">On-Device Edge ML</h3>
+                            <div class="card-sub">LightGBM + TF-IDF + dHash</div>
+                        </div>
+                        <button class="arrow-btn" onclick="window.jumpTab('tab-studio')"
+                            title="Open Live ML Lab">↗</button>
+                    </div>
+                    <div class="serif-stat">$0.00 <span
+                            style="font-family:var(--font-sans); font-size:0.85rem; color:var(--ink-3);">/ 1k
+                            users</span></div>
+                    <div style="display:flex; gap:6px; flex-wrap:wrap; margin-top:12px;">
+                        <span class="badge badge-sage">188.2 KB JSON</span>
+                        <span class="badge badge-blue">&lt;5 ms JS</span>
+                        <span class="badge badge-amber">64-bit dHash</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Filter Chips -->
+            <div class="filter-row">
+                <button class="chip active" data-filter="all">All Rescues</button>
+                <button class="chip" data-filter="finish">Finish-Line (1:1 Match)</button>
+                <button class="chip" data-filter="dog">Dogs</button>
+                <button class="chip" data-filter="cat">Cats</button>
+                <button class="chip" data-filter="verified">Verified Shelters</button>
+            </div>
+
+            <div id="pet-feed" class="pet-grid">
+                <div class="card">Loading on-device ML bundle...</div>
+            </div>
+        </section>
+
+        <!-- TAB 2: LIVE ML LAB & TRUST SHIELD (FIXED FORM UI) -->
+        <section id="tab-studio" class="tab-panel">
+            <div class="card" style="padding:24px;">
+                <div class="card-head" style="margin-bottom:18px;">
+                    <div>
+                        <h2 style="margin:0; font-family:var(--font-serif); font-size:1.85rem; font-weight:400;">Live
+                            On-Device ML &amp; Trust Shield</h2>
+                        <div class="card-sub">Test fresh Malaysian rescue inputs + photo duplicate detection directly on
+                            your device.</div>
+                    </div>
+                    <span class="badge badge-sage">$0.00 Local JS</span>
+                </div>
+
+                <form id="live-score-form" class="form-grid">
+                    <div class="field"><label for="f-name">Pet Name</label><input id="f-name" type="text" value="Kopi"
+                            required /></div>
+                    <div class="field"><label for="f-type">Species</label>
+                        <select id="f-type">
+                            <option value="1">Dog</option>
+                            <option value="2">Cat</option>
+                        </select>
+                    </div>
+                    <div class="field"><label for="f-age">Age (Months)</label><input id="f-age" type="number" min="0"
+                            max="240" value="18" required /></div>
+                    <div class="field"><label for="f-mixed">Breed Type</label>
+                        <select id="f-mixed">
+                            <option value="1">Local Mixed / Mongrel</option>
+                            <option value="0">Purebred</option>
+                        </select>
+                    </div>
+                    <div class="field"><label for="f-deworm">Dewormed?</label>
+                        <select id="f-deworm">
+                            <option value="2">No (Needs RM15)</option>
+                            <option value="1">Yes</option>
+                        </select>
+                    </div>
+                    <div class="field"><label for="f-vacc">Vaccinated?</label>
+                        <select id="f-vacc">
+                            <option value="2">No (Needs RM45)</option>
+                            <option value="1">Yes</option>
+                        </select>
+                    </div>
+                    <div class="field"><label for="f-steril">Sterilized?</label>
+                        <select id="f-steril">
+                            <option value="2">No</option>
+                            <option value="1">Yes</option>
+                        </select>
+                    </div>
+                    <div class="field"><label for="f-health">Health Condition</label>
+                        <select id="f-health">
+                            <option value="1">Healthy</option>
+                            <option value="2">Minor Injury</option>
+                            <option value="3">Serious Care</option>
+                        </select>
+                    </div>
+                    <div class="field"><label for="f-fee">Adoption Fee (RM)</label><input id="f-fee" type="number"
+                            min="0" max="1000" value="0" /></div>
+                    <div class="field">
+                        <label>Rescue Photo (Tests Canvas dHash &amp; Clarity)</label>
+                        <label class="file-drop" for="f-photo">
+                            <span class="file-name" id="f-photo-label">Tap to choose photo (optional)</span>
+                            <span class="file-pill">Upload Photo</span>
+                            <input id="f-photo" type="file" accept="image/*" />
+                        </label>
+                    </div>
+                    <div class="field full-span">
+                        <label for="f-desc">Rescue Story (English / Malay)</label>
+                        <textarea id="f-desc"
+                            rows="3">Gentle adult stray dog rescued near Shah Alam. Friendly with kids, needs deworming and vaccine before adoption.</textarea>
+                    </div>
+                    <div class="full-span" style="margin-top:4px;">
+                        <button type="submit" class="btn btn-dark" style="width:100%; padding:13px;">Run On-Device ML
+                            &amp; Trust Shield →</button>
+                    </div>
+                </form>
+                <div id="live-ml-output"></div>
+            </div>
+        </section>
+
+        <!-- TAB 3: BENCHMARKS & COUNTERFACTUAL SIMULATION -->
+        <section id="tab-evidence" class="tab-panel">
+            <div id="evidence-content"></div>
+            <div style="margin-top:14px;">
+                <button id="reset-demo-btn" class="btn btn-soft" style="width:100%;">Reset Sandbox Demo State</button>
+            </div>
+        </section>
+    </main>
+
+    <!-- MOBILE-ONLY BOTTOM FLOATING PILL DOCK -->
+    <div class="mobile-dock-wrap">
+        <nav class="mobile-dock" aria-label="Mobile Navigation">
+            <button class="mobile-nav-btn active" data-tab="tab-feed">Finish-Line</button>
+            <button class="mobile-nav-btn" data-tab="tab-studio">ML Lab</button>
+            <button class="mobile-nav-btn" data-tab="tab-evidence">Benchmarks</button>
+        </nav>
+    </div>
+
+    <!-- CHECKOUT MODAL -->
+    <div id="checkout-modal" class="modal-backdrop">
+        <div class="modal" id="modal-body"></div>
+    </div>
+
+    <!-- COMMAND PALETTE (Cmd/Ctrl + K) -->
+    <div id="cmd-modal" class="modal-backdrop">
+        <div class="modal cmd-modal">
+            <div class="cmd-input-wrap">
+                <span style="color:var(--ink-3); font-weight:700;">⌘</span>
+                <input id="cmd-input" class="cmd-input" type="text"
+                    placeholder="Search rescues, open ML Lab, filter Finish-Line..." autocomplete="off" />
+                <span class="kbd">ESC</span>
+            </div>
+            <div id="cmd-list" class="cmd-list"></div>
+        </div>
+    </div>
+
+    <script src="./js/ml_engine.js"></script>
+    <script src="./js/app.js"></script>
+</body>
+
+</html>
